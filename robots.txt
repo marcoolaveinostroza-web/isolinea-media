@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://marcoolaveinostroza-web.github.io/isolinea-media/sitemap.xml
