@@ -1,0 +1,599 @@
+1
+00:00:00,000 --> 00:00:02,740
+Domingo 22 de mayo de 1960.
+
+2
+00:00:02,640 --> 00:00:04,080
+Tres y once de la tarde.
+
+3
+00:00:03,980 --> 00:00:05,960
+El sur de Chile empezó a moverse, y no
+
+4
+00:00:05,860 --> 00:00:07,520
+paró durante unos diez minutos.
+
+5
+00:00:07,460 --> 00:00:09,900
+Fue el terremoto más grande que la humanidad ha
+
+6
+00:00:09,800 --> 00:00:11,620
+medido con instrumentos:
+
+7
+00:00:11,520 --> 00:00:13,390
+magnitud 9,5.
+
+8
+00:00:13,560 --> 00:00:16,580
+Destruyó ciudades, levantó un tsunami que cruzó el océano
+
+9
+00:00:16,480 --> 00:00:19,560
+Pacífico, despertó un volcán y dejó a Valdivia al
+
+10
+00:00:19,620 --> 00:00:21,060
+borde de una inundación.
+
+11
+00:00:21,060 --> 00:00:23,260
+Vamos a reconstruirlo con mapas y datos:
+
+12
+00:00:23,160 --> 00:00:24,810
+qué pasó, por qué fue tan grande y por
+
+13
+00:00:24,760 --> 00:00:26,270
+qué se sintió en todo el planeta.
+
+14
+00:00:26,280 --> 00:00:28,020
+Primero, la víspera.
+
+15
+00:00:28,080 --> 00:00:30,820
+El sábado 21 de mayo, un día antes, un
+
+16
+00:00:30,720 --> 00:00:34,150
+fuerte terremoto sacudió Concepción y la zona de Arauco.
+
+17
+00:00:34,220 --> 00:00:36,220
+Muchos pensaron que ese era el gran sismo.
+
+18
+00:00:36,120 --> 00:00:37,160
+Se equivocaban:
+
+19
+00:00:37,060 --> 00:00:38,600
+era el comienzo de una serie.
+
+20
+00:00:38,500 --> 00:00:40,480
+El más grande llegó al día siguiente, más al
+
+21
+00:00:40,380 --> 00:00:40,980
+sur.
+
+22
+00:00:41,040 --> 00:00:42,920
+Para entender lo que vino, hay que mirar bajo
+
+23
+00:00:42,820 --> 00:00:43,500
+el mar.
+
+24
+00:00:43,560 --> 00:00:45,900
+Frente a Chile, la placa de Nazca se mete
+
+25
+00:00:45,800 --> 00:00:47,600
+bajo la placa Sudamericana.
+
+26
+00:00:47,500 --> 00:00:50,380
+Avanza unos 7 centímetros al año, más o menos
+
+27
+00:00:50,280 --> 00:00:51,400
+lo que crecen tus uñas.
+
+28
+00:00:51,300 --> 00:00:54,340
+Pero las placas no se deslizan suaves.
+
+29
+00:00:54,240 --> 00:00:57,080
+Se traban, y la presión se acumula durante siglos,
+
+30
+00:00:57,000 --> 00:00:58,850
+hasta que la falla cede de golpe.
+
+31
+00:00:58,900 --> 00:01:00,720
+Los sedimentos de la costa muestran que esta misma
+
+32
+00:01:00,620 --> 00:01:02,980
+zona ya había tenido terremotos gigantes.
+
+33
+00:01:02,880 --> 00:01:05,720
+El último comparable fue en 1575.
+
+34
+00:01:05,620 --> 00:01:08,490
+En promedio, separados por cerca de 300 años.
+
+35
+00:01:08,560 --> 00:01:09,540
+Ahora sí:
+
+36
+00:01:09,440 --> 00:01:10,990
+el domingo 22 de mayo.
+
+37
+00:01:11,060 --> 00:01:12,460
+A las tres y once de la tarde, la
+
+38
+00:01:12,360 --> 00:01:13,940
+falla se rompió cerca de la costa de la
+
+39
+00:01:13,840 --> 00:01:14,730
+Araucanía.
+
+40
+00:01:14,680 --> 00:01:16,800
+Pero la ruptura no fue un punto.
+
+41
+00:01:16,700 --> 00:01:18,200
+Se abrió a lo largo de cerca de mil
+
+42
+00:01:18,100 --> 00:01:20,540
+kilómetros, desde Lebu hasta Puerto Aysén.
+
+43
+00:01:20,440 --> 00:01:22,740
+Es una distancia parecida a la que hay entre
+
+44
+00:01:22,640 --> 00:01:23,800
+Santiago y Puerto Montt.
+
+45
+00:01:23,700 --> 00:01:25,560
+Toda esa franja de la falla se deslizó en
+
+46
+00:01:25,460 --> 00:01:26,480
+una sola tarde.
+
+47
+00:01:26,500 --> 00:01:27,760
+Y no se movió un poco.
+
+48
+00:01:27,660 --> 00:01:30,260
+Según los modelos que reconstruyen la ruptura, cerca de
+
+49
+00:01:30,160 --> 00:01:31,980
+Valdivia un lado de la falla se desplazó más
+
+50
+00:01:31,880 --> 00:01:33,720
+de 30 metros respecto del otro.
+
+51
+00:01:33,620 --> 00:01:35,700
+Es la altura de un edificio de diez pisos.
+
+52
+00:01:35,760 --> 00:01:38,020
+En algunos lugares, el suelo se sacudió durante unos
+
+53
+00:01:37,920 --> 00:01:39,080
+diez minutos.
+
+54
+00:01:38,980 --> 00:01:41,060
+La mayoría de los sismos fuertes dura menos de
+
+55
+00:01:40,960 --> 00:01:41,790
+un minuto.
+
+56
+00:01:41,780 --> 00:01:44,170
+¿Qué tan grande fue, comparado con otros?
+
+57
+00:01:44,260 --> 00:01:46,940
+Desde que existen sismógrafos, nadie ha superado a Valdivia.
+
+58
+00:01:46,840 --> 00:01:50,820
+Alaska, en 1964, llegó a 9,2.
+
+59
+00:01:50,720 --> 00:01:54,250
+Sumatra en 2004 y Japón en 2011, a 9,1.
+
+60
+00:01:54,280 --> 00:01:57,180
+Y el 27F, el terremoto del 27 de febrero
+
+61
+00:01:57,080 --> 00:02:00,390
+de 2010 que muchos recordamos, fue de 8,8.
+
+62
+00:02:00,440 --> 00:02:02,860
+La diferencia parece pequeña, pero la escala no es
+
+63
+00:02:02,760 --> 00:02:03,520
+lineal.
+
+64
+00:02:03,420 --> 00:02:05,900
+Cada grado de magnitud libera unas 32 veces más
+
+65
+00:02:05,800 --> 00:02:06,680
+energía.
+
+66
+00:02:06,760 --> 00:02:08,720
+Por eso Valdivia liberó cerca de 11 veces la
+
+67
+00:02:08,620 --> 00:02:10,110
+energía del 27F.
+
+68
+00:02:10,140 --> 00:02:11,960
+Lo que pasó después cambió el paisaje.
+
+69
+00:02:11,860 --> 00:02:15,300
+Esta foto muestra casas de madera dañadas en Valdivia.
+
+70
+00:02:15,200 --> 00:02:17,180
+Pero el cambio más profundo no estaba en las
+
+71
+00:02:17,080 --> 00:02:17,900
+calles.
+
+72
+00:02:17,800 --> 00:02:18,990
+Estaba en el suelo.
+
+73
+00:02:19,100 --> 00:02:21,020
+A lo largo de la costa, desde Arauco hasta
+
+74
+00:02:20,920 --> 00:02:22,980
+Chiloé, el terreno bajó entre uno y un metro
+
+75
+00:02:22,880 --> 00:02:23,590
+y medio.
+
+76
+00:02:23,680 --> 00:02:25,960
+Campos y riberas quedaron bajo el agua.
+
+77
+00:02:25,860 --> 00:02:28,620
+Así nacieron humedales que todavía existen, como el del
+
+78
+00:02:28,520 --> 00:02:30,380
+río Cruces, junto a Valdivia.
+
+79
+00:02:30,480 --> 00:02:31,970
+Y entonces, el mar.
+
+80
+00:02:32,000 --> 00:02:34,140
+El fondo marino se movió de golpe y levantó
+
+81
+00:02:34,040 --> 00:02:34,680
+un tsunami.
+
+82
+00:02:34,580 --> 00:02:36,460
+Las primeras olas golpearon la costa del sur de
+
+83
+00:02:36,360 --> 00:02:37,780
+Chile en pocos minutos.
+
+84
+00:02:37,680 --> 00:02:39,600
+Pero la ola no se detuvo ahí.
+
+85
+00:02:39,500 --> 00:02:42,600
+Atravesó el océano y, unas 15 horas después, llegó
+
+86
+00:02:42,500 --> 00:02:43,340
+a Hawái.
+
+87
+00:02:43,400 --> 00:02:45,940
+En la bahía de Hilo, el agua subió 10,7
+
+88
+00:02:45,840 --> 00:02:46,850
+metros.
+
+89
+00:02:46,760 --> 00:02:49,030
+En Hawái murieron 61 personas.
+
+90
+00:02:49,060 --> 00:02:51,190
+Lo más duro es que en Hilo hubo aviso.
+
+91
+00:02:51,100 --> 00:02:53,080
+Las sirenas sonaron más de cuatro horas antes de
+
+92
+00:02:53,000 --> 00:02:54,070
+que llegara el agua.
+
+93
+00:02:54,100 --> 00:02:56,360
+Pero muchas personas se quedaron cerca de la costa.
+
+94
+00:02:56,260 --> 00:02:58,160
+No sabían que un tsunami no es una ola,
+
+95
+00:02:58,060 --> 00:02:59,960
+sino una serie de olas, y que la primera
+
+96
+00:02:59,860 --> 00:03:01,120
+no siempre es la peor.
+
+97
+00:03:01,200 --> 00:03:03,840
+Unas 22 horas después del terremoto, la ola llegó
+
+98
+00:03:03,740 --> 00:03:05,420
+a Japón, al otro lado del planeta.
+
+99
+00:03:05,320 --> 00:03:07,750
+Allí murieron más de 120 personas.
+
+100
+00:03:07,740 --> 00:03:10,000
+Un terremoto en Chile cobró vidas a unos 17.000
+
+101
+00:03:09,900 --> 00:03:11,270
+kilómetros de distancia.
+
+102
+00:03:11,320 --> 00:03:13,630
+En tierra, el peligro no había terminado.
+
+103
+00:03:13,700 --> 00:03:16,400
+Dos días después, el 24 de mayo, entró en
+
+104
+00:03:16,300 --> 00:03:19,320
+erupción el Cordón Caulle, junto al volcán Puyehue.
+
+105
+00:03:19,400 --> 00:03:22,360
+Mientras tanto, crecía un peligro más silencioso.
+
+106
+00:03:22,260 --> 00:03:24,860
+Deslizamientos de tierra taparon el río San Pedro, el
+
+107
+00:03:24,760 --> 00:03:26,600
+desagüe natural del lago Riñihue.
+
+108
+00:03:26,620 --> 00:03:29,000
+Sin salida, el lago empezó a subir.
+
+109
+00:03:29,020 --> 00:03:31,160
+Llegó a estar unos 26 metros sobre su nivel
+
+110
+00:03:31,060 --> 00:03:31,480
+normal.
+
+111
+00:03:31,380 --> 00:03:34,040
+Si la barrera de tierra cedía de golpe, una
+
+112
+00:03:33,940 --> 00:03:35,820
+enorme masa de agua bajaría por el río hasta
+
+113
+00:03:35,720 --> 00:03:38,600
+Valdivia, una ciudad ya golpeada por el terremoto.
+
+114
+00:03:38,750 --> 00:03:41,660
+Cientos de trabajadores de ENDESA, CORFO y Obras Públicas,
+
+115
+00:03:41,560 --> 00:03:43,920
+junto a militares, trabajaron bajo la lluvia para abrir
+
+116
+00:03:43,820 --> 00:03:45,810
+canales y vaciar el lago de a poco.
+
+117
+00:03:45,860 --> 00:03:48,580
+En julio de 1960, el agua salió de forma
+
+118
+00:03:48,480 --> 00:03:50,720
+controlada y Valdivia se salvó.
+
+119
+00:03:50,620 --> 00:03:52,910
+Esa hazaña se recuerda como el Riñihuazo.
+
+120
+00:03:52,980 --> 00:03:55,120
+Hay un último efecto, y es el más difícil
+
+121
+00:03:55,020 --> 00:03:56,000
+de imaginar.
+
+122
+00:03:56,060 --> 00:03:58,080
+El terremoto fue tan grande que hizo vibrar a
+
+123
+00:03:57,980 --> 00:04:00,260
+la Tierra completa, como una campana después de un
+
+124
+00:04:00,160 --> 00:04:00,800
+golpe.
+
+125
+00:04:01,000 --> 00:04:03,960
+Instrumentos en California registraron esas oscilaciones.
+
+126
+00:04:03,860 --> 00:04:06,640
+La más lenta tardaba unos 54 minutos en completar
+
+127
+00:04:06,540 --> 00:04:07,300
+un ciclo.
+
+128
+00:04:07,360 --> 00:04:09,690
+Fue la primera vez que la ciencia observó con
+
+129
+00:04:09,600 --> 00:04:11,930
+claridad estas vibraciones del planeta entero.
+
+130
+00:04:11,960 --> 00:04:14,300
+Y queda una lección que sirve hoy, si vives
+
+131
+00:04:14,200 --> 00:04:15,870
+o viajas por la costa de Chile.
+
+132
+00:04:15,960 --> 00:04:17,920
+Si un sismo te hace difícil mantenerte en pie
+
+133
+00:04:17,820 --> 00:04:20,120
+y estás en zona de evacuación por tsunami, no
+
+134
+00:04:20,020 --> 00:04:21,400
+esperes ninguna alerta.
+
+135
+00:04:21,300 --> 00:04:22,990
+Sube de inmediato a un lugar alto.
+
+136
+00:04:23,080 --> 00:04:24,420
+Y si ves que el mar se retira de
+
+137
+00:04:24,320 --> 00:04:26,800
+forma extraña, dejando el fondo a la vista, evacúa
+
+138
+00:04:26,700 --> 00:04:27,440
+también.
+
+139
+00:04:27,340 --> 00:04:28,180
+Es la ola que viene.
+
+140
+00:04:28,080 --> 00:04:30,900
+En Chile, cerca de dos millones de personas quedaron
+
+141
+00:04:30,800 --> 00:04:31,650
+sin hogar.
+
+142
+00:04:31,720 --> 00:04:33,840
+Las cifras de muertos varían según la fuente.
+
+143
+00:04:33,740 --> 00:04:37,360
+El Servicio Geológico de Estados Unidos registra 1.655.
+
+144
+00:04:37,260 --> 00:04:41,120
+Otras estimaciones van de 490 a 5.700.
+
+145
+00:04:41,180 --> 00:04:43,440
+Más de sesenta años después, sigue siendo la vara
+
+146
+00:04:43,340 --> 00:04:45,710
+con que se miden todos los terremotos del mundo.
+
+147
+00:04:45,780 --> 00:04:48,540
+¿Alguien de tu familia vivió el terremoto del 60?
+
+148
+00:04:48,440 --> 00:04:50,740
+Cuéntanos en los comentarios dónde estaba.
+
+149
+00:04:50,640 --> 00:04:52,720
+Y si quieres entender el 27F con la misma
+
+150
+00:04:52,620 --> 00:04:54,550
+lupa, ese es el próximo capítulo.
