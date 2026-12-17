@@ -1,0 +1,611 @@
+1
+00:00:00,000 --> 00:00:03,320
+Casi el 40% de la capacidad de observación astronómica
+
+2
+00:00:03,220 --> 00:00:05,500
+del mundo está en un solo país.
+
+3
+00:00:05,400 --> 00:00:07,580
+Y no es Estados Unidos, ni China.
+
+4
+00:00:07,480 --> 00:00:08,320
+Es Chile.
+
+5
+00:00:08,380 --> 00:00:10,560
+Y cuando terminen los telescopios gigantes que se están
+
+6
+00:00:10,460 --> 00:00:13,440
+construyendo en el norte, podría superar el 60%.
+
+7
+00:00:13,340 --> 00:00:16,500
+Europa, Estados Unidos y Japón cruzan el planeta para
+
+8
+00:00:16,400 --> 00:00:18,820
+instalar sus mejores ojos en un desierto del norte
+
+9
+00:00:18,720 --> 00:00:19,500
+de Chile.
+
+10
+00:00:19,400 --> 00:00:20,320
+¿Por qué ahí?
+
+11
+00:00:20,360 --> 00:00:23,500
+La respuesta mezcla un océano frío, una cordillera, un
+
+12
+00:00:23,400 --> 00:00:25,600
+desierto que casi no ve lluvia y un acuerdo
+
+13
+00:00:25,500 --> 00:00:26,760
+diplomático.
+
+14
+00:00:26,660 --> 00:00:27,910
+Vamos por partes.
+
+15
+00:00:27,880 --> 00:00:30,200
+Primero, qué necesita un telescopio.
+
+16
+00:00:30,350 --> 00:00:33,560
+Necesita noches despejadas, aire seco, aire quieto y
+
+17
+00:00:33,460 --> 00:00:34,410
+oscuridad.
+
+18
+00:00:34,380 --> 00:00:36,380
+Las nubes tapan y el vapor de agua absorbe
+
+19
+00:00:36,380 --> 00:00:37,370
+parte de la luz.
+
+20
+00:00:37,640 --> 00:00:40,160
+La turbulencia hace titilar las estrellas, y las luces
+
+21
+00:00:40,200 --> 00:00:42,130
+de las ciudades borran lo más débil.
+
+22
+00:00:42,220 --> 00:00:44,340
+Encontrar las cuatro juntas es rarísimo.
+
+23
+00:00:44,240 --> 00:00:46,100
+El norte de Chile las tiene, y por una
+
+24
+00:00:46,000 --> 00:00:47,810
+razón geográfica muy concreta.
+
+25
+00:00:47,900 --> 00:00:49,300
+Empecemos por el mar.
+
+26
+00:00:49,380 --> 00:00:50,980
+Frente a la costa corre hacia el norte la
+
+27
+00:00:50,880 --> 00:00:53,200
+corriente de Humboldt, agua fría que sube desde el
+
+28
+00:00:53,100 --> 00:00:54,200
+fondo del océano.
+
+29
+00:00:54,100 --> 00:00:55,820
+Esa agua enfría la capa más baja de la
+
+30
+00:00:55,720 --> 00:00:56,160
+atmósfera.
+
+31
+00:00:56,060 --> 00:00:59,420
+Al mismo tiempo, sobre el Pacífico se instala un
+
+32
+00:00:59,320 --> 00:01:00,340
+anticiclón.
+
+33
+00:01:00,260 --> 00:01:02,480
+Es una zona de alta presión donde masas secas
+
+34
+00:01:02,520 --> 00:01:05,180
+descienden lentamente desde la altura y se calientan al
+
+35
+00:01:05,080 --> 00:01:05,790
+bajar.
+
+36
+00:01:05,840 --> 00:01:06,920
+Resultado:
+
+37
+00:01:06,820 --> 00:01:10,100
+abajo, una capa fría y húmeda; arriba, una tibia
+
+38
+00:01:10,360 --> 00:01:10,440
+y seca.
+
+39
+00:01:10,340 --> 00:01:13,920
+Es una inversión térmica, y funciona como una tapa.
+
+40
+00:01:14,020 --> 00:01:16,460
+La humedad y las nubes bajas quedan atrapadas cerca
+
+41
+00:01:16,360 --> 00:01:17,660
+de la costa.
+
+42
+00:01:17,560 --> 00:01:20,000
+Las cumbres de los cerros quedan por encima, en
+
+43
+00:01:19,900 --> 00:01:21,900
+una atmósfera seca y estable.
+
+44
+00:01:21,800 --> 00:01:24,240
+Por eso el desierto casi no recibe lluvia.
+
+45
+00:01:24,300 --> 00:01:25,300
+Ahora miremos los números.
+
+46
+00:01:25,200 --> 00:01:28,020
+En Atacama hay cielos despejados y secos más de
+
+47
+00:01:27,920 --> 00:01:29,240
+300 días al año.
+
+48
+00:01:29,260 --> 00:01:32,680
+En el cerro Paranal, a 2.635 metros de altura
+
+49
+00:01:32,580 --> 00:01:35,760
+y 120 kilómetros al sur de Antofagasta, cerca del
+
+50
+00:01:35,660 --> 00:01:38,430
+90% de las noches sirven para observar.
+
+51
+00:01:38,500 --> 00:01:41,920
+Cuando Europa eligió ese cerro, en 1990, comparó años
+
+52
+00:01:41,820 --> 00:01:42,920
+de mediciones.
+
+53
+00:01:42,820 --> 00:01:45,920
+Paranal tenía 2,4 veces más noches de visión excepcional
+
+54
+00:01:45,820 --> 00:01:47,490
+que La Silla, que ya era uno de los
+
+55
+00:01:47,460 --> 00:01:48,790
+mejores sitios del mundo.
+
+56
+00:01:48,860 --> 00:01:50,040
+Ahí está el VLT:
+
+57
+00:01:49,940 --> 00:01:52,980
+cuatro telescopios con espejos de 8,2 metros cada uno,
+
+58
+00:01:52,920 --> 00:01:53,960
+que pueden trabajar juntos.
+
+59
+00:01:53,860 --> 00:01:57,440
+Pero hay telescopios que necesitan algo todavía más extremo.
+
+60
+00:01:57,590 --> 00:02:00,480
+ALMA no capta luz visible, sino ondas milimétricas, y
+
+61
+00:02:00,380 --> 00:02:02,360
+el vapor de agua del aire las absorbe.
+
+62
+00:02:02,280 --> 00:02:04,180
+Por eso está en el llano de Chajnantor, a
+
+63
+00:02:04,160 --> 00:02:05,590
+5.000 metros de altura.
+
+64
+00:02:05,680 --> 00:02:08,640
+Son 66 antenas que pueden separarse hasta 16 kilómetros
+
+65
+00:02:08,540 --> 00:02:11,120
+y funcionar como un solo telescopio gigante.
+
+66
+00:02:11,180 --> 00:02:13,040
+Ahí arriba, si se condensara todo el vapor de
+
+67
+00:02:12,940 --> 00:02:15,360
+agua sobre las antenas, en un día típico formaría
+
+68
+00:02:15,260 --> 00:02:17,760
+una capa de apenas 1,1 milímetros.
+
+69
+00:02:17,780 --> 00:02:19,060
+Esto no partió ayer.
+
+70
+00:02:18,960 --> 00:02:23,040
+En 1962, un consorcio de universidades de Estados Unidos
+
+71
+00:02:22,940 --> 00:02:25,720
+eligió el cerro Tololo, cerca de Vicuña.
+
+72
+00:02:25,620 --> 00:02:27,560
+Europa buscó su propio sitio y llegó a La
+
+73
+00:02:27,460 --> 00:02:29,930
+Silla, unos 100 kilómetros más al norte.
+
+74
+00:02:30,040 --> 00:02:33,820
+Ambos observatorios se inauguraron en 1969.
+
+75
+00:02:33,720 --> 00:02:36,990
+Desde entonces, cada década llegó un telescopio más grande.
+
+76
+00:02:37,040 --> 00:02:38,930
+¿Y qué gana Chile con prestar su cielo?
+
+77
+00:02:38,980 --> 00:02:43,160
+En 1995, Chile y el Observatorio Europeo Austral firmaron
+
+78
+00:02:43,060 --> 00:02:43,620
+un acuerdo.
+
+79
+00:02:43,520 --> 00:02:46,940
+Los astrónomos de instituciones chilenas pueden acceder
+
+80
+00:02:46,840 --> 00:02:49,680
+hasta al 10% del tiempo de observación en esos
+
+81
+00:02:49,580 --> 00:02:50,970
+telescopios.
+
+82
+00:02:50,900 --> 00:02:54,000
+El Congreso lo ratificó en 1996.
+
+83
+00:02:54,060 --> 00:02:57,020
+En 2011, ese mismo 10% se extendió al telescopio
+
+84
+00:02:56,920 --> 00:02:58,760
+más grande que se está construyendo.
+
+85
+00:02:58,660 --> 00:03:01,120
+Para un astrónomo joven, eso es acceso a equipos
+
+86
+00:03:01,020 --> 00:03:03,560
+que en otros países son casi imposibles de conseguir.
+
+87
+00:03:03,620 --> 00:03:06,240
+Y desde estos cerros se han hecho descubrimientos de
+
+88
+00:03:06,140 --> 00:03:07,090
+Premio Nobel.
+
+89
+00:03:07,180 --> 00:03:10,580
+A partir de 1989, astrónomos de la Universidad de
+
+90
+00:03:10,480 --> 00:03:12,720
+Chile y de Tololo, entre ellos José Maza y
+
+91
+00:03:12,620 --> 00:03:14,780
+Mario Hamuy, buscaron supernovas.
+
+92
+00:03:14,680 --> 00:03:17,000
+Son estrellas que explotan y brillan tanto como una
+
+93
+00:03:16,900 --> 00:03:17,970
+galaxia entera.
+
+94
+00:03:18,040 --> 00:03:20,760
+Aprendieron a medir su brillo real con precisión.
+
+95
+00:03:20,660 --> 00:03:22,940
+Esas supernovas cercanas fueron la regla de medir que
+
+96
+00:03:22,840 --> 00:03:24,900
+usaron los dos equipos que descubrieron que el universo
+
+97
+00:03:24,800 --> 00:03:26,800
+se expande cada vez más rápido.
+
+98
+00:03:26,700 --> 00:03:28,440
+Nobel de Física 2011.
+
+99
+00:03:28,500 --> 00:03:31,310
+Y en Paranal, el equipo de Reinhard Genzel siguió
+
+100
+00:03:31,220 --> 00:03:33,680
+durante casi 30 años las estrellas que giran en
+
+101
+00:03:33,620 --> 00:03:35,080
+el centro de la Vía Láctea.
+
+102
+00:03:35,160 --> 00:03:37,780
+Esas órbitas revelaron un objeto invisible de unos 4
+
+103
+00:03:37,680 --> 00:03:39,640
+millones de veces la masa del Sol:
+
+104
+00:03:39,540 --> 00:03:41,490
+un agujero negro supermasivo.
+
+105
+00:03:41,420 --> 00:03:43,100
+Nobel de Física 2020.
+
+106
+00:03:43,160 --> 00:03:44,910
+Y ahora vienen los gigantes.
+
+107
+00:03:44,940 --> 00:03:47,380
+En el cerro Armazones, a 3.046 metros y muy
+
+108
+00:03:47,280 --> 00:03:50,200
+cerca de Paranal, se construye el ELT, el Telescopio
+
+109
+00:03:50,100 --> 00:03:51,460
+Extremadamente Grande.
+
+110
+00:03:51,360 --> 00:03:53,660
+Su espejo principal mide 39 metros.
+
+111
+00:03:53,720 --> 00:03:55,840
+La luz que junta un telescopio crece con el
+
+112
+00:03:55,740 --> 00:03:57,060
+área de su espejo.
+
+113
+00:03:56,960 --> 00:03:59,880
+Un espejo de 39 metros recoge unas 23 veces
+
+114
+00:03:59,780 --> 00:04:02,180
+más luz que uno de 8,2.
+
+115
+00:04:02,080 --> 00:04:04,620
+Según el calendario de ESO, su primera luz será
+
+116
+00:04:04,520 --> 00:04:07,800
+en marzo de 2029, y las primeras observaciones científicas
+
+117
+00:04:07,700 --> 00:04:09,320
+en diciembre de 2030.
+
+118
+00:04:09,280 --> 00:04:11,620
+Más al sur, en Las Campanas, está en diseño
+
+119
+00:04:11,520 --> 00:04:14,080
+final el Telescopio Gigante de Magallanes:
+
+120
+00:04:13,980 --> 00:04:17,200
+siete espejos de 8,4 metros que funcionan como uno
+
+121
+00:04:17,100 --> 00:04:18,800
+de 25,4.
+
+122
+00:04:18,920 --> 00:04:20,080
+Y uno ya funciona:
+
+123
+00:04:19,980 --> 00:04:22,260
+el Observatorio Vera Rubin, en el cerro Pachón.
+
+124
+00:04:22,160 --> 00:04:24,280
+Su cámara tiene 3.200 megapíxeles:
+
+125
+00:04:24,180 --> 00:04:26,420
+es la cámara digital más grande del mundo.
+
+126
+00:04:26,360 --> 00:04:28,860
+Mostró sus primeras imágenes el 23 de junio de
+
+127
+00:04:28,760 --> 00:04:30,020
+2025.
+
+128
+00:04:29,920 --> 00:04:32,780
+En unas 10 horas de observación encontró 2.104 asteroides
+
+129
+00:04:32,680 --> 00:04:34,020
+que nadie había visto.
+
+130
+00:04:33,920 --> 00:04:35,650
+Y su estudio durará 10 años.
+
+131
+00:04:35,740 --> 00:04:37,520
+Pero este cielo se puede perder.
+
+132
+00:04:37,580 --> 00:04:39,460
+El enemigo es la luz artificial.
+
+133
+00:04:39,360 --> 00:04:42,060
+Hace poco se propuso un complejo industrial de energía,
+
+134
+00:04:41,960 --> 00:04:45,500
+llamado INNA, a solo 11 kilómetros del VLT.
+
+135
+00:04:45,650 --> 00:04:48,140
+ESO calculó que aumentaría la contaminación lumínica sobre
+
+136
+00:04:48,040 --> 00:04:50,600
+el VLT en al menos un 35%.
+
+137
+00:04:50,500 --> 00:04:52,920
+Hubo cartas de astrónomos de todo el mundo, y
+
+138
+00:04:52,820 --> 00:04:55,600
+el 23 de enero de 2026 la empresa anunció
+
+139
+00:04:55,500 --> 00:04:56,960
+que abandonaba el proyecto.
+
+140
+00:04:56,860 --> 00:04:58,390
+Esta vez el cielo ganó.
+
+141
+00:04:58,440 --> 00:05:00,500
+Pero las ciudades del norte siguen creciendo.
+
+142
+00:05:00,580 --> 00:05:02,480
+Por eso Chile tiene una norma que limita la
+
+143
+00:05:02,380 --> 00:05:03,880
+luz que se escapa hacia el cielo.
+
+144
+00:05:03,780 --> 00:05:06,380
+Antes regía solo en zonas protegidas; desde el 19
+
+145
+00:05:06,280 --> 00:05:09,280
+de octubre de 2026 rige en todo el país.
+
+146
+00:05:09,180 --> 00:05:11,660
+Un cielo oscuro también es un recurso natural, como
+
+147
+00:05:11,560 --> 00:05:12,740
+el cobre o el agua.
+
+148
+00:05:12,820 --> 00:05:14,440
+¿Has visto alguna vez el cielo del norte de
+
+149
+00:05:14,340 --> 00:05:15,380
+noche?
+
+150
+00:05:15,280 --> 00:05:16,880
+Cuéntanos desde dónde.
+
+151
+00:05:16,780 --> 00:05:17,900
+Y en el próximo capítulo:
+
+152
+00:05:17,800 --> 00:05:20,210
+por qué el desierto de Atacama es el más
+
+153
+00:05:20,160 --> 00:05:20,870
+seco del mundo.
